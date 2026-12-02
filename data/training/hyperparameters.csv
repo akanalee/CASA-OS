@@ -1,0 +1,17 @@
+Parameter,Value
+Graph encoder,3 GIN layers; d_h=128
+"Discount factor, lambda",0.99
+"PPO clip width, epsilon",0.20
+"Value coefficient, c_V",0.50
+"Entropy coefficient, c_H",0.001
+Learning rate,1e-4
+Learning-rate schedule,x0.95 every 50 iterations
+Optimizer,Adam
+"Episodes per update, K",24
+PPO epochs per update,3
+Gradient-norm clip,1.0
+"Return-scale update rate, zeta",0.05
+Experiments per training campaign,36
+"Maximum training iterations, I",1000
+"Penalty weight of maximum waiting-time constraint, w_T",1.0
+"Penalty floor, phi",0.1

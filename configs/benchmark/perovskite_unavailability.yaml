@@ -1,0 +1,148 @@
+env_config:
+  n_jobs: 30
+  buffer_size: 100
+  tmax_constraints: &id001
+  - from_step: S4
+    to_step: S6
+    max_waiting_time: 45.0
+  setup_times: {}
+  mask_config:
+    tmax_lookahead_depth: 2
+    tmax_time_budget_ms: 10
+    cache_enabled: true
+  min_processing_time: 0.0
+process_steps:
+  S1_precursor_mix:
+    machines:
+    - id: liquid_handler_1
+      type: liquid_handler
+      capacity: 1
+    - id: liquid_handler_2
+      type: liquid_handler
+      capacity: 1
+    - id: liquid_handler_3
+      type: liquid_handler
+      capacity: 1
+    processing_time:
+      base: 5.0
+      std: 0.5
+      distribution: normal
+  S2_robotic_transfer:
+    machines:
+    - id: robot_arm_1
+      type: robot_arm
+      capacity: 1
+    - id: robot_arm_2
+      type: robot_arm
+      capacity: 1
+    processing_time:
+      base: 1.0
+      std: 0.1
+      distribution: normal
+  S3_spin_coat:
+    machines:
+    - id: spin_coater_1
+      type: spin_coater
+      capacity: 1
+    - id: spin_coater_2
+      type: spin_coater
+      capacity: 1
+    - id: spin_coater_3
+      type: spin_coater
+      capacity: 1
+    processing_time:
+      base: 5.0
+      std: 0.5
+      distribution: normal
+  S4_anneal:
+    machines:
+    - id: anneal_chamber_1
+      type: anneal_chamber
+      capacity: 1
+    - id: anneal_chamber_2
+      type: anneal_chamber
+      capacity: 1
+    - id: anneal_chamber_3
+      type: anneal_chamber
+      capacity: 1
+    processing_time:
+      base: 40.0
+      std: 4.0
+      distribution: normal
+  S5_stage_load:
+    machines:
+    - id: load_lock_1
+      type: load_lock
+      capacity: 1
+    - id: load_lock_2
+      type: load_lock
+      capacity: 1
+    processing_time:
+      base: 2.0
+      std: 0.2
+      distribution: normal
+  S6_characterize:
+    machines:
+    - id: xrd_1
+      type: xrd
+      capacity: 1
+    - id: xrd_2
+      type: xrd
+      capacity: 1
+    processing_time:
+      base: 40.0
+      std: 4.0
+      distribution: normal
+job_types:
+  SDL_experiment:
+    sequence:
+    - S1
+    - S2
+    - S3
+    - S2
+    - S4
+    - S2
+    - S5
+    - S6
+    material: sample
+    priority: normal
+    weight: 1.0
+generation_config:
+  parameter_space:
+    temperature:
+    - 400
+    - 600
+    pressure:
+    - 1
+    - 10
+    flow_rate:
+    - 10
+    - 100
+    time:
+    - 5
+    - 20
+  exploration_schedule:
+    phase_1:
+      jobs_range:
+      - 0
+      - 10
+      param_variation: 0.25
+    phase_2:
+      jobs_range:
+      - 10
+      - 50
+      param_variation: 0.1
+    phase_3:
+      jobs_range:
+      - 50
+      - 200
+      param_variation: 0.05
+  learning_model: gaussian_process
+  seed: 42
+unavailability_windows:
+- resource: anneal_chamber_1
+  a: 180.0
+  b: 330.0
+- resource: spin_coater_1
+  a: 390.0
+  b: 450.0

@@ -1,0 +1,91 @@
+syntax = "proto3";
+
+import "SiLAFramework.proto";
+
+package sila2.io.casaos.instruments.sdlinstrument.v1;
+
+service SDLInstrument {
+  rpc RunOperation (sila2.io.casaos.instruments.sdlinstrument.v1.RunOperation_Parameters) returns (sila2.org.silastandard.CommandConfirmation) {}
+  rpc RunOperation_Info (sila2.org.silastandard.CommandExecutionUUID) returns (stream sila2.org.silastandard.ExecutionInfo) {}
+  rpc RunOperation_Result(sila2.org.silastandard.CommandExecutionUUID) returns (sila2.io.casaos.instruments.sdlinstrument.v1.RunOperation_Responses) {}
+  rpc QueryOperation (sila2.io.casaos.instruments.sdlinstrument.v1.QueryOperation_Parameters) returns (sila2.io.casaos.instruments.sdlinstrument.v1.QueryOperation_Responses) {}
+  rpc Get_InstrumentName (sila2.io.casaos.instruments.sdlinstrument.v1.Get_InstrumentName_Parameters) returns (sila2.io.casaos.instruments.sdlinstrument.v1.Get_InstrumentName_Responses) {}
+  rpc Get_InstrumentClass (sila2.io.casaos.instruments.sdlinstrument.v1.Get_InstrumentClass_Parameters) returns (sila2.io.casaos.instruments.sdlinstrument.v1.Get_InstrumentClass_Responses) {}
+  rpc Get_SupportedOperationTypes (sila2.io.casaos.instruments.sdlinstrument.v1.Get_SupportedOperationTypes_Parameters) returns (sila2.io.casaos.instruments.sdlinstrument.v1.Get_SupportedOperationTypes_Responses) {}
+  rpc Get_SupportedParameters (sila2.io.casaos.instruments.sdlinstrument.v1.Get_SupportedParameters_Parameters) returns (sila2.io.casaos.instruments.sdlinstrument.v1.Get_SupportedParameters_Responses) {}
+  rpc Subscribe_State (sila2.io.casaos.instruments.sdlinstrument.v1.Subscribe_State_Parameters) returns (stream sila2.io.casaos.instruments.sdlinstrument.v1.Subscribe_State_Responses) {}
+  rpc Subscribe_CurrentOperationId (sila2.io.casaos.instruments.sdlinstrument.v1.Subscribe_CurrentOperationId_Parameters) returns (stream sila2.io.casaos.instruments.sdlinstrument.v1.Subscribe_CurrentOperationId_Responses) {}
+}
+
+message RunOperation_Parameters {
+  sila2.org.silastandard.String OperationId = 1;
+  sila2.org.silastandard.String OperationType = 2;
+  sila2.org.silastandard.String ExperimentId = 3;
+  sila2.org.silastandard.String Parameters = 4;
+}
+
+message RunOperation_Responses {
+  sila2.org.silastandard.Real ActualStartMinute = 1;
+  sila2.org.silastandard.Real ActualEndMinute = 2;
+  sila2.org.silastandard.Boolean Succeeded = 3;
+  sila2.org.silastandard.Boolean SampleConsumed = 4;
+  sila2.org.silastandard.Boolean InstrumentFit = 5;
+  sila2.org.silastandard.String ResultPayload = 6;
+}
+
+message QueryOperation_Parameters {
+  sila2.org.silastandard.String OperationId = 1;
+}
+
+message QueryOperation_Responses {
+  sila2.org.silastandard.Boolean Known = 1;
+  sila2.org.silastandard.Boolean Finished = 2;
+  sila2.org.silastandard.Boolean Succeeded = 3;
+  sila2.org.silastandard.Boolean SampleConsumed = 4;
+  sila2.org.silastandard.Boolean InstrumentFit = 5;
+  sila2.org.silastandard.Real ActualStartMinute = 6;
+  sila2.org.silastandard.Real ActualEndMinute = 7;
+  sila2.org.silastandard.String ResultPayload = 8;
+}
+
+message Get_InstrumentName_Parameters {
+}
+
+message Get_InstrumentName_Responses {
+  sila2.org.silastandard.String InstrumentName = 1;
+}
+
+message Get_InstrumentClass_Parameters {
+}
+
+message Get_InstrumentClass_Responses {
+  sila2.org.silastandard.String InstrumentClass = 1;
+}
+
+message Get_SupportedOperationTypes_Parameters {
+}
+
+message Get_SupportedOperationTypes_Responses {
+  sila2.org.silastandard.String SupportedOperationTypes = 1;
+}
+
+message Get_SupportedParameters_Parameters {
+}
+
+message Get_SupportedParameters_Responses {
+  sila2.org.silastandard.String SupportedParameters = 1;
+}
+
+message Subscribe_State_Parameters {
+}
+
+message Subscribe_State_Responses {
+  sila2.org.silastandard.String State = 1;
+}
+
+message Subscribe_CurrentOperationId_Parameters {
+}
+
+message Subscribe_CurrentOperationId_Responses {
+  sila2.org.silastandard.String CurrentOperationId = 1;
+}

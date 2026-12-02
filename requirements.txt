@@ -1,0 +1,10 @@
+numpy==2.0.2
+scipy==1.13.1
+scikit-learn==1.6.1
+torch==2.8.0
+gymnasium==1.1.1
+PyYAML==6.0.3
+ortools==9.15.6755
+gurobipy==12.0.3
+sila2==0.13.0
+tqdm==4.69.1

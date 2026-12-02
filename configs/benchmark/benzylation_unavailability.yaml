@@ -1,0 +1,259 @@
+env_config:
+  n_jobs: 30
+  buffer_size: 100
+  tmax_constraints: &id001
+  - from_step: S4
+    to_step: S5
+    max_waiting_time: 5.0
+  - from_step: S5
+    to_step: S6
+    max_waiting_time: 45.0
+  setup_times: {}
+  mask_config:
+    tmax_lookahead_depth: 2
+    tmax_time_budget_ms: 10
+    cache_enabled: true
+  min_processing_time: 0.0
+process_steps:
+  S1_ptc_base_prep:
+    machines:
+    - id: liquid_handler_1
+      type: liquid_handler
+      capacity: 1
+    - id: liquid_handler_2
+      type: liquid_handler
+      capacity: 1
+    - id: liquid_handler_3
+      type: liquid_handler
+      capacity: 1
+    - id: liquid_handler_4
+      type: liquid_handler
+      capacity: 1
+    - id: liquid_handler_5
+      type: liquid_handler
+      capacity: 1
+    - id: liquid_handler_6
+      type: liquid_handler
+      capacity: 1
+    - id: liquid_handler_7
+      type: liquid_handler
+      capacity: 1
+    - id: liquid_handler_8
+      type: liquid_handler
+      capacity: 1
+    processing_time:
+      base: 3.0
+      std: 0.3
+      distribution: normal
+  S2_robotic_transfer:
+    machines:
+    - id: robot_arm_1
+      type: robot_arm
+      capacity: 1
+    - id: robot_arm_2
+      type: robot_arm
+      capacity: 1
+    processing_time:
+      base: 1.0
+      std: 0.1
+      distribution: normal
+  S3_substrate_bnbr_dose:
+    machines:
+    - id: doser_1
+      type: doser
+      capacity: 1
+    - id: doser_2
+      type: doser
+      capacity: 1
+    - id: doser_3
+      type: doser
+      capacity: 1
+    - id: doser_4
+      type: doser
+      capacity: 1
+    - id: doser_5
+      type: doser
+      capacity: 1
+    - id: doser_6
+      type: doser
+      capacity: 1
+    - id: doser_7
+      type: doser
+      capacity: 1
+    - id: doser_8
+      type: doser
+      capacity: 1
+    processing_time:
+      base: 2.0
+      std: 0.2
+      distribution: normal
+  S4_biphasic_alkylation:
+    machines:
+    - id: alkylation_reactor_1
+      type: alkylation_reactor
+      capacity: 1
+    - id: alkylation_reactor_2
+      type: alkylation_reactor
+      capacity: 1
+    - id: alkylation_reactor_3
+      type: alkylation_reactor
+      capacity: 1
+    - id: alkylation_reactor_4
+      type: alkylation_reactor
+      capacity: 1
+    - id: alkylation_reactor_5
+      type: alkylation_reactor
+      capacity: 1
+    - id: alkylation_reactor_6
+      type: alkylation_reactor
+      capacity: 1
+    - id: alkylation_reactor_7
+      type: alkylation_reactor
+      capacity: 1
+    - id: alkylation_reactor_8
+      type: alkylation_reactor
+      capacity: 1
+    - id: alkylation_reactor_9
+      type: alkylation_reactor
+      capacity: 1
+    - id: alkylation_reactor_10
+      type: alkylation_reactor
+      capacity: 1
+    - id: alkylation_reactor_11
+      type: alkylation_reactor
+      capacity: 1
+    - id: alkylation_reactor_12
+      type: alkylation_reactor
+      capacity: 1
+    - id: alkylation_reactor_13
+      type: alkylation_reactor
+      capacity: 1
+    - id: alkylation_reactor_14
+      type: alkylation_reactor
+      capacity: 1
+    - id: alkylation_reactor_15
+      type: alkylation_reactor
+      capacity: 1
+    - id: alkylation_reactor_16
+      type: alkylation_reactor
+      capacity: 1
+    processing_time:
+      base: 20.0
+      std: 2.0
+      distribution: normal
+  S5_separate_quench:
+    machines:
+    - id: separator_1
+      type: separator
+      capacity: 1
+    - id: separator_2
+      type: separator
+      capacity: 1
+    - id: separator_3
+      type: separator
+      capacity: 1
+    - id: separator_4
+      type: separator
+      capacity: 1
+    - id: separator_5
+      type: separator
+      capacity: 1
+    - id: separator_6
+      type: separator
+      capacity: 1
+    - id: separator_7
+      type: separator
+      capacity: 1
+    - id: separator_8
+      type: separator
+      capacity: 1
+    processing_time:
+      base: 2.0
+      std: 0.2
+      distribution: normal
+  S6_lcms_analysis:
+    machines:
+    - id: lcms_1
+      type: lcms
+      capacity: 1
+    - id: lcms_2
+      type: lcms
+      capacity: 1
+    processing_time:
+      base: 12.0
+      std: 1.2
+      distribution: normal
+job_types:
+  SDL_experiment:
+    sequence:
+    - S1
+    - S2
+    - S3
+    - S4
+    - S2
+    - S5
+    - S2
+    - S6
+    material: sample
+    priority: normal
+    weight: 1.0
+generation_config:
+  parameter_space:
+    temperature:
+    - 400
+    - 600
+    pressure:
+    - 1
+    - 10
+    flow_rate:
+    - 10
+    - 100
+    time:
+    - 5
+    - 20
+  exploration_schedule:
+    phase_1:
+      jobs_range:
+      - 0
+      - 10
+      param_variation: 0.25
+    phase_2:
+      jobs_range:
+      - 10
+      - 50
+      param_variation: 0.1
+    phase_3:
+      jobs_range:
+      - 50
+      - 200
+      param_variation: 0.05
+  learning_model: gaussian_process
+  seed: 42
+unavailability_windows:
+- resource: alkylation_reactor_1
+  a: 54.0
+  b: 108.0
+- resource: alkylation_reactor_2
+  a: 54.0
+  b: 108.0
+- resource: alkylation_reactor_3
+  a: 54.0
+  b: 108.0
+- resource: alkylation_reactor_4
+  a: 54.0
+  b: 108.0
+- resource: alkylation_reactor_5
+  a: 54.0
+  b: 108.0
+- resource: alkylation_reactor_6
+  a: 54.0
+  b: 108.0
+- resource: alkylation_reactor_7
+  a: 54.0
+  b: 108.0
+- resource: alkylation_reactor_8
+  a: 54.0
+  b: 108.0
+- resource: lcms_1
+  a: 117.0
+  b: 135.0

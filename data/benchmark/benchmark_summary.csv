@@ -1,0 +1,26 @@
+SDL,Method,n_trials,Makespan_mean_min,Makespan_sd_min,Computation_time_mean_s,Computation_time_sd_s,Total_evaluations_mean,Total_evaluations_sd,Tmax_violations_total_5_trials,Valid_experiments_mean_of_30
+Thin-film deposition,MILP (Gurobi),5,166.59,3.76,309.0,8.6,20.8,3.0,0,30.0
+Thin-film deposition,Source-specific DRL scheduler,5,170.21,4.54,19.0,6.8,96.6,43.9,0,30.0
+Thin-film deposition,CASA (this work),5,173.53,3.70,16.0,2.6,180.0,50.0,0,30.0
+Thin-film deposition,ChemOS built-in dispatch,5,176.57,1.56,0.1,0.0,,,127,4.6
+Thin-film deposition,GEMS penalty-aware scheduler,5,232.17,13.55,766.6,49.7,,,32,23.6
+Phase-transfer benzylation,MILP (Gurobi),5,197.85,3.18,901.1,242.5,18.8,0.4,0,30.0
+Phase-transfer benzylation,Source-specific DRL scheduler,5,263.49,13.10,75.6,16.4,396.4,81.6,0,30.0
+Phase-transfer benzylation,CASA (this work),5,205.00,6.69,3.0,0.9,58.4,22.0,0,30.0
+Phase-transfer benzylation,ChemOS built-in dispatch,5,211.42,5.27,0.0,0.0,,,13,27.4
+Phase-transfer benzylation,GEMS penalty-aware scheduler,5,248.56,18.94,1175.5,48.9,,,102,9.6
+Buchwald-Hartwig amination,MILP (Gurobi),5,214.19,3.17,5481.2,123.3,19.0,0.0,0,30.0
+Buchwald-Hartwig amination,Source-specific DRL scheduler,5,218.33,4.73,24.6,2.1,122.4,10.2,0,30.0
+Buchwald-Hartwig amination,CASA (this work),5,218.29,3.36,5.7,4.1,54.4,32.7,0,30.0
+Buchwald-Hartwig amination,ChemOS built-in dispatch,5,225.45,3.53,0.0,0.0,,,30,24.0
+Buchwald-Hartwig amination,GEMS penalty-aware scheduler,5,230.45,5.65,875.6,68.2,,,1,29.8
+Suzuki-Miyaura coupling,MILP (Gurobi),5,191.79,4.44,5279.5,359.8,19.0,0.0,0,30.0
+Suzuki-Miyaura coupling,Source-specific DRL scheduler,5,199.93,6.80,15.7,5.4,65.0,20.3,0,30.0
+Suzuki-Miyaura coupling,CASA (this work),5,196.79,4.82,8.4,3.3,71.2,24.2,0,30.0
+Suzuki-Miyaura coupling,ChemOS built-in dispatch,5,202.38,4.16,0.0,0.0,,,40,22.0
+Suzuki-Miyaura coupling,GEMS penalty-aware scheduler,5,203.73,2.38,1310.9,27.7,,,0,30.0
+Perovskite thin film,MILP (Gurobi),5,619.98,9.58,3695.2,447.7,19.0,0.0,0,30.0
+Perovskite thin film,Source-specific DRL scheduler,5,706.30,28.25,10.2,5.6,51.8,37.3,0,30.0
+Perovskite thin film,CASA (this work),5,644.03,3.91,20.3,5.2,267.2,71.1,0,30.0
+Perovskite thin film,ChemOS built-in dispatch,5,656.86,7.77,0.1,0.1,,,110,8.0
+Perovskite thin film,GEMS penalty-aware scheduler,5,723.17,31.79,1510.2,114.0,,,48,20.4

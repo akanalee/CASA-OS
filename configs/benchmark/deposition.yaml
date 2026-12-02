@@ -1,0 +1,220 @@
+env_config:
+  n_jobs: 30
+  buffer_size: 100
+  tmax_constraints: &id001
+  - from_step: S2
+    to_step: S3
+    max_waiting_time: 10.0
+  - from_step: S3
+    to_step: S4
+    max_waiting_time: 10.0
+  - from_step: S4
+    to_step: S6
+    max_waiting_time: 30.0
+  - from_step: S4
+    to_step: S7
+    max_waiting_time: 30.0
+  setup_times: {}
+  mask_config:
+    tmax_lookahead_depth: 2
+    tmax_time_budget_ms: 10
+    cache_enabled: true
+  min_processing_time: 0.0
+process_steps:
+  S1_substrate_prep:
+    machines:
+    - id: SPU_1
+      type: substrate_processor
+      capacity: 1
+    - id: SPU_2
+      type: substrate_processor
+      capacity: 1
+    - id: SPU_3
+      type: substrate_processor
+      capacity: 1
+    - id: SPU_4
+      type: substrate_processor
+      capacity: 1
+    - id: SPU_5
+      type: substrate_processor
+      capacity: 1
+    - id: SPU_6
+      type: substrate_processor
+      capacity: 1
+    processing_time:
+      base: 2.5
+      std: 0.25
+      distribution: normal
+  S2_robotic_transfer:
+    machines:
+    - id: robot_arm_1
+      type: robot_arm
+      capacity: 1
+    - id: robot_arm_2
+      type: robot_arm
+      capacity: 1
+    processing_time:
+      base: 1.0
+      std: 0.1
+      distribution: normal
+  S3_pre_reaction:
+    machines:
+    - id: pre_reactor_1
+      type: pre_reactor
+      capacity: 1
+    - id: pre_reactor_2
+      type: pre_reactor
+      capacity: 1
+    - id: pre_reactor_3
+      type: pre_reactor
+      capacity: 1
+    - id: pre_reactor_4
+      type: pre_reactor
+      capacity: 1
+    - id: pre_reactor_5
+      type: pre_reactor
+      capacity: 1
+    - id: pre_reactor_6
+      type: pre_reactor
+      capacity: 1
+    processing_time:
+      base: 5.0
+      std: 0.5
+      distribution: normal
+  S4_reactor:
+    machines:
+    - id: reactor_1
+      type: deposition_reactor
+      capacity: 1
+    - id: reactor_2
+      type: deposition_reactor
+      capacity: 1
+    - id: reactor_3
+      type: deposition_reactor
+      capacity: 1
+    - id: reactor_4
+      type: deposition_reactor
+      capacity: 1
+    - id: reactor_5
+      type: deposition_reactor
+      capacity: 1
+    - id: reactor_6
+      type: deposition_reactor
+      capacity: 1
+    - id: reactor_7
+      type: deposition_reactor
+      capacity: 1
+    - id: reactor_8
+      type: deposition_reactor
+      capacity: 1
+    - id: reactor_9
+      type: deposition_reactor
+      capacity: 1
+    - id: reactor_10
+      type: deposition_reactor
+      capacity: 1
+    - id: reactor_11
+      type: deposition_reactor
+      capacity: 1
+    - id: reactor_12
+      type: deposition_reactor
+      capacity: 1
+    processing_time:
+      base: 5.0
+      std: 0.5
+      distribution: normal
+  S5_cooling:
+    machines:
+    - id: cooling_chamber_1
+      type: cooling_chamber
+      capacity: 1
+    - id: cooling_chamber_2
+      type: cooling_chamber
+      capacity: 1
+    - id: cooling_chamber_3
+      type: cooling_chamber
+      capacity: 1
+    - id: cooling_chamber_4
+      type: cooling_chamber
+      capacity: 1
+    - id: cooling_chamber_5
+      type: cooling_chamber
+      capacity: 1
+    - id: cooling_chamber_6
+      type: cooling_chamber
+      capacity: 1
+    processing_time:
+      base: 5.0
+      std: 0.5
+      distribution: normal
+  S6_spectroscopy:
+    machines:
+    - id: spectrometer_1
+      type: spectrometer
+      capacity: 1
+    - id: spectrometer_2
+      type: spectrometer
+      capacity: 1
+    processing_time:
+      base: 5.0
+      std: 0.5
+      distribution: normal
+  S7_mass_spec:
+    machines:
+    - id: ICP_MS_1
+      type: mass_spectrometer
+      capacity: 1
+    - id: ICP_MS_2
+      type: mass_spectrometer
+      capacity: 1
+    processing_time:
+      base: 10.0
+      std: 1.0
+      distribution: normal
+job_types:
+  SDL_experiment:
+    sequence:
+    - S1
+    - S2
+    - S3
+    - S4
+    - S5
+    - S2
+    - S6
+    - S2
+    - S7
+    material: sample
+    priority: normal
+    weight: 1.0
+generation_config:
+  parameter_space:
+    temperature:
+    - 400
+    - 600
+    pressure:
+    - 1
+    - 10
+    flow_rate:
+    - 10
+    - 100
+    time:
+    - 5
+    - 20
+  exploration_schedule:
+    phase_1:
+      jobs_range:
+      - 0
+      - 10
+      param_variation: 0.25
+    phase_2:
+      jobs_range:
+      - 10
+      - 50
+      param_variation: 0.1
+    phase_3:
+      jobs_range:
+      - 50
+      - 200
+      param_variation: 0.05
+  learning_model: gaussian_process
+  seed: 42

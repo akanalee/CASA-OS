@@ -1,0 +1,9 @@
+Operation,Description_(instrument),Instrument_capacity,Expected_duration_min
+Op 1,Catalyst activation (glovebox station),6,4.0
+Op 2,Substrate-base mixing (mixer),6,2.0
+Op 3,Robotic transfer (robot arm),2,1.0
+Op 4,Coupling reaction (flow reactor),4,10.0
+Op 5,Quench (quench module),2,1.0
+Op 6,Dilution and preparation (liquid handler),4,3.0
+Op 7,Robotic transfer (robot arm),2,1.0
+Op 8,LC-MS analysis (LC-MS),2,12.0

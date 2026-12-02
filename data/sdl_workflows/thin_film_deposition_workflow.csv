@@ -1,0 +1,10 @@
+Operation,Description_(instrument),Instrument_capacity,Expected_duration_min
+Op 1,Substrate preparation (substrate processor),6,2.5
+Op 2,Robotic transfer (robot arm),2,1.0
+Op 3,Pre-reaction conditioning (pre-reactor),6,5.0
+Op 4,Deposition (deposition reactor),12,5.0
+Op 5,Cooling (cooling chamber),6,5.0
+Op 6,Robotic transfer (robot arm),2,1.0
+Op 7,Optical spectroscopy (spectrometer),2,5.0
+Op 8,Robotic transfer (robot arm),2,1.0
+Op 9,ICP-MS analysis (ICP-MS),2,10.0

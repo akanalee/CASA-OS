@@ -1,0 +1,126 @@
+SDL,Method,Trial,Seed,Makespan_min,Computation_time_s,Total_evaluations,Tmax_violated_experiments,Valid_experiments_of_30
+Thin-film deposition,MILP (Gurobi),1,11111,166.3592,303.298,19,0,30
+Thin-film deposition,MILP (Gurobi),2,22222,171.7343,302.968,19,0,30
+Thin-film deposition,MILP (Gurobi),3,33333,164.6922,312.531,26,0,30
+Thin-film deposition,MILP (Gurobi),4,44444,161.7709,322.699,19,0,30
+Thin-film deposition,MILP (Gurobi),5,55555,168.4010,303.652,21,0,30
+Thin-film deposition,Source-specific DRL scheduler,1,11111,167.2892,18.695,54,0,30
+Thin-film deposition,Source-specific DRL scheduler,2,22222,178.1994,30.065,156,0,30
+Thin-film deposition,Source-specific DRL scheduler,3,33333,167.8022,19.429,123,0,30
+Thin-film deposition,Source-specific DRL scheduler,4,44444,169.5108,14.303,94,0,30
+Thin-film deposition,Source-specific DRL scheduler,5,55555,168.2362,12.741,56,0,30
+Thin-film deposition,CASA (this work),1,11111,178.5476,15.986,220,0,30
+Thin-film deposition,CASA (this work),2,22222,174.5091,19.505,230,0,30
+Thin-film deposition,CASA (this work),3,33333,173.8873,13.174,170,0,30
+Thin-film deposition,CASA (this work),4,44444,172.3692,14.005,104,0,30
+Thin-film deposition,CASA (this work),5,55555,168.3161,17.336,176,0,30
+Thin-film deposition,ChemOS built-in dispatch,1,11111,175.0308,0.057,,26,4
+Thin-film deposition,ChemOS built-in dispatch,2,22222,178.8814,0.073,,26,4
+Thin-film deposition,ChemOS built-in dispatch,3,33333,176.8422,0.052,,25,5
+Thin-film deposition,ChemOS built-in dispatch,4,44444,176.8806,0.075,,25,5
+Thin-film deposition,ChemOS built-in dispatch,5,55555,175.2101,0.058,,25,5
+Thin-film deposition,GEMS penalty-aware scheduler,1,11111,223.8465,721.498,,6,24
+Thin-film deposition,GEMS penalty-aware scheduler,2,22222,253.1155,847.647,,6,24
+Thin-film deposition,GEMS penalty-aware scheduler,3,33333,219.1101,744.015,,5,25
+Thin-film deposition,GEMS penalty-aware scheduler,4,44444,237.6811,778.250,,6,24
+Thin-film deposition,GEMS penalty-aware scheduler,5,55555,227.0939,741.790,,9,21
+Phase-transfer benzylation,MILP (Gurobi),1,11111,199.8024,774.723,19,0,30
+Phase-transfer benzylation,MILP (Gurobi),2,22222,193.4271,715.216,18,0,30
+Phase-transfer benzylation,MILP (Gurobi),3,33333,200.8079,858.884,19,0,30
+Phase-transfer benzylation,MILP (Gurobi),4,44444,195.5799,1323.451,19,0,30
+Phase-transfer benzylation,MILP (Gurobi),5,55555,199.6224,833.126,19,0,30
+Phase-transfer benzylation,Source-specific DRL scheduler,1,11111,276.4901,95.907,490,0,30
+Phase-transfer benzylation,Source-specific DRL scheduler,2,22222,269.2095,56.154,365,0,30
+Phase-transfer benzylation,Source-specific DRL scheduler,3,33333,257.4006,87.630,468,0,30
+Phase-transfer benzylation,Source-specific DRL scheduler,4,44444,243.6161,74.448,292,0,30
+Phase-transfer benzylation,Source-specific DRL scheduler,5,55555,270.7404,63.995,367,0,30
+Phase-transfer benzylation,CASA (this work),1,11111,207.9683,1.932,65,0,30
+Phase-transfer benzylation,CASA (this work),2,22222,198.0851,2.206,44,0,30
+Phase-transfer benzylation,CASA (this work),3,33333,214.1261,3.972,69,0,30
+Phase-transfer benzylation,CASA (this work),4,44444,198.8335,3.168,29,0,30
+Phase-transfer benzylation,CASA (this work),5,55555,206.0000,3.623,85,0,30
+Phase-transfer benzylation,ChemOS built-in dispatch,1,11111,212.5787,0.043,,3,27
+Phase-transfer benzylation,ChemOS built-in dispatch,2,22222,208.8727,0.048,,3,27
+Phase-transfer benzylation,ChemOS built-in dispatch,3,33333,216.9235,0.048,,3,27
+Phase-transfer benzylation,ChemOS built-in dispatch,4,44444,203.6923,0.051,,2,28
+Phase-transfer benzylation,ChemOS built-in dispatch,5,55555,215.0371,0.058,,2,28
+Phase-transfer benzylation,GEMS penalty-aware scheduler,1,11111,222.5552,1241.911,,19,11
+Phase-transfer benzylation,GEMS penalty-aware scheduler,2,22222,255.9308,1190.396,,21,9
+Phase-transfer benzylation,GEMS penalty-aware scheduler,3,33333,271.3664,1124.350,,20,10
+Phase-transfer benzylation,GEMS penalty-aware scheduler,4,44444,255.8645,1129.794,,22,8
+Phase-transfer benzylation,GEMS penalty-aware scheduler,5,55555,237.0977,1191.013,,20,10
+Buchwald-Hartwig amination,MILP (Gurobi),1,11111,215.3796,5523.765,19,0,30
+Buchwald-Hartwig amination,MILP (Gurobi),2,22222,215.3926,5652.472,19,0,30
+Buchwald-Hartwig amination,MILP (Gurobi),3,33333,217.9321,5478.426,19,0,30
+Buchwald-Hartwig amination,MILP (Gurobi),4,44444,209.6228,5314.757,19,0,30
+Buchwald-Hartwig amination,MILP (Gurobi),5,55555,212.6004,5436.607,19,0,30
+Buchwald-Hartwig amination,Source-specific DRL scheduler,1,11111,216.0027,24.013,124,0,30
+Buchwald-Hartwig amination,Source-specific DRL scheduler,2,22222,220.6862,23.857,113,0,30
+Buchwald-Hartwig amination,Source-specific DRL scheduler,3,33333,225.4892,25.906,116,0,30
+Buchwald-Hartwig amination,Source-specific DRL scheduler,4,44444,213.8362,27.235,120,0,30
+Buchwald-Hartwig amination,Source-specific DRL scheduler,5,55555,215.6587,21.886,139,0,30
+Buchwald-Hartwig amination,CASA (this work),1,11111,218.3338,12.530,107,0,30
+Buchwald-Hartwig amination,CASA (this work),2,22222,220.1285,6.300,64,0,30
+Buchwald-Hartwig amination,CASA (this work),3,33333,222.5261,2.585,27,0,30
+Buchwald-Hartwig amination,CASA (this work),4,44444,213.6137,2.680,31,0,30
+Buchwald-Hartwig amination,CASA (this work),5,55555,216.8437,4.273,43,0,30
+Buchwald-Hartwig amination,ChemOS built-in dispatch,1,11111,226.7814,0.026,,6,24
+Buchwald-Hartwig amination,ChemOS built-in dispatch,2,22222,223.8064,0.022,,6,24
+Buchwald-Hartwig amination,ChemOS built-in dispatch,3,33333,230.1779,0.025,,6,24
+Buchwald-Hartwig amination,ChemOS built-in dispatch,4,44444,220.6672,0.042,,6,24
+Buchwald-Hartwig amination,ChemOS built-in dispatch,5,55555,225.8179,0.019,,6,24
+Buchwald-Hartwig amination,GEMS penalty-aware scheduler,1,11111,238.3088,863.727,,0,30
+Buchwald-Hartwig amination,GEMS penalty-aware scheduler,2,22222,229.0273,836.162,,0,30
+Buchwald-Hartwig amination,GEMS penalty-aware scheduler,3,33333,233.0004,842.876,,0,30
+Buchwald-Hartwig amination,GEMS penalty-aware scheduler,4,44444,223.0227,838.969,,0,30
+Buchwald-Hartwig amination,GEMS penalty-aware scheduler,5,55555,228.8811,996.082,,1,29
+Suzuki-Miyaura coupling,MILP (Gurobi),1,11111,195.2357,5702.062,19,0,30
+Suzuki-Miyaura coupling,MILP (Gurobi),2,22222,197.2474,5257.046,19,0,30
+Suzuki-Miyaura coupling,MILP (Gurobi),3,33333,190.4161,5152.425,19,0,30
+Suzuki-Miyaura coupling,MILP (Gurobi),4,44444,189.8780,5520.797,19,0,30
+Suzuki-Miyaura coupling,MILP (Gurobi),5,55555,186.1785,4765.204,19,0,30
+Suzuki-Miyaura coupling,Source-specific DRL scheduler,1,11111,202.5087,18.595,73,0,30
+Suzuki-Miyaura coupling,Source-specific DRL scheduler,2,22222,210.0385,22.920,93,0,30
+Suzuki-Miyaura coupling,Source-specific DRL scheduler,3,33333,193.5452,8.669,40,0,30
+Suzuki-Miyaura coupling,Source-specific DRL scheduler,4,44444,199.5281,14.684,67,0,30
+Suzuki-Miyaura coupling,Source-specific DRL scheduler,5,55555,194.0147,13.476,52,0,30
+Suzuki-Miyaura coupling,CASA (this work),1,11111,200.6461,7.229,61,0,30
+Suzuki-Miyaura coupling,CASA (this work),2,22222,202.0161,11.885,79,0,30
+Suzuki-Miyaura coupling,CASA (this work),3,33333,196.9814,9.266,94,0,30
+Suzuki-Miyaura coupling,CASA (this work),4,44444,194.1125,10.246,88,0,30
+Suzuki-Miyaura coupling,CASA (this work),5,55555,190.1812,3.399,34,0,30
+Suzuki-Miyaura coupling,ChemOS built-in dispatch,1,11111,203.9603,0.035,,8,22
+Suzuki-Miyaura coupling,ChemOS built-in dispatch,2,22222,207.8458,0.035,,8,22
+Suzuki-Miyaura coupling,ChemOS built-in dispatch,3,33333,198.4049,0.036,,8,22
+Suzuki-Miyaura coupling,ChemOS built-in dispatch,4,44444,203.7276,0.035,,8,22
+Suzuki-Miyaura coupling,ChemOS built-in dispatch,5,55555,197.9858,0.044,,8,22
+Suzuki-Miyaura coupling,GEMS penalty-aware scheduler,1,11111,206.5423,1327.305,,0,30
+Suzuki-Miyaura coupling,GEMS penalty-aware scheduler,2,22222,204.3847,1329.175,,0,30
+Suzuki-Miyaura coupling,GEMS penalty-aware scheduler,3,33333,203.0942,1309.921,,0,30
+Suzuki-Miyaura coupling,GEMS penalty-aware scheduler,4,44444,204.5412,1263.265,,0,30
+Suzuki-Miyaura coupling,GEMS penalty-aware scheduler,5,55555,200.0958,1324.821,,0,30
+Perovskite thin film,MILP (Gurobi),1,11111,630.6294,3328.924,19,0,30
+Perovskite thin film,MILP (Gurobi),2,22222,606.1011,4073.512,19,0,30
+Perovskite thin film,MILP (Gurobi),3,33333,618.0322,3238.728,19,0,30
+Perovskite thin film,MILP (Gurobi),4,44444,627.2340,3587.483,19,0,30
+Perovskite thin film,MILP (Gurobi),5,55555,617.9028,4247.118,19,0,30
+Perovskite thin film,Source-specific DRL scheduler,1,11111,734.9699,18.920,118,0,30
+Perovskite thin film,Source-specific DRL scheduler,2,22222,684.5149,6.108,35,0,30
+Perovskite thin film,Source-specific DRL scheduler,3,33333,694.2890,9.035,42,0,30
+Perovskite thin film,Source-specific DRL scheduler,4,44444,738.3581,11.996,35,0,30
+Perovskite thin film,Source-specific DRL scheduler,5,55555,679.3885,5.020,29,0,30
+Perovskite thin film,CASA (this work),1,11111,638.6573,22.672,229,0,30
+Perovskite thin film,CASA (this work),2,22222,644.6888,13.415,170,0,30
+Perovskite thin film,CASA (this work),3,33333,647.4500,18.030,267,0,30
+Perovskite thin film,CASA (this work),4,44444,647.7837,27.255,342,0,30
+Perovskite thin film,CASA (this work),5,55555,641.5713,19.924,328,0,30
+Perovskite thin film,ChemOS built-in dispatch,1,11111,650.7562,0.048,,21,9
+Perovskite thin film,ChemOS built-in dispatch,2,22222,646.4589,0.251,,23,7
+Perovskite thin film,ChemOS built-in dispatch,3,33333,661.6811,0.081,,21,9
+Perovskite thin film,ChemOS built-in dispatch,4,44444,664.2577,0.048,,24,6
+Perovskite thin film,ChemOS built-in dispatch,5,55555,661.1308,0.037,,21,9
+Perovskite thin film,GEMS penalty-aware scheduler,1,11111,767.8172,1481.214,,7,23
+Perovskite thin film,GEMS penalty-aware scheduler,2,22222,703.3638,1711.820,,9,21
+Perovskite thin film,GEMS penalty-aware scheduler,3,33333,733.9907,1434.465,,10,20
+Perovskite thin film,GEMS penalty-aware scheduler,4,44444,726.5869,1456.242,,10,20
+Perovskite thin film,GEMS penalty-aware scheduler,5,55555,684.0942,1467.300,,12,18

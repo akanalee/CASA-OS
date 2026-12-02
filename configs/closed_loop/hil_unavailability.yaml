@@ -1,0 +1,57 @@
+env_config:
+  n_jobs: 12
+  execution_tolerance: 0.02
+  buffer_size: 100
+  tmax_constraints: &id001
+  - from_step: S3
+    to_step: S4
+    max_waiting_time: 0.800
+  setup_times: {}
+  mask_config:
+    tmax_lookahead_depth: 2
+    tmax_time_budget_ms: 10
+    cache_enabled: true
+
+process_steps:
+  S1_precursor_mix:
+    machines:
+    - {id: liquid_handler_1, type: liquid_handler, capacity: 1}
+    - {id: liquid_handler_2, type: liquid_handler, capacity: 1}
+    processing_time: {base: 1.00, std: 0.015, distribution: normal}
+  S2_transfer:
+    machines:
+    - {id: robot_arm_1, type: robot_arm, capacity: 1}
+    - {id: robot_arm_2, type: robot_arm, capacity: 1}
+    processing_time: {base: 0.50, std: 0.010, distribution: normal}
+  S3_react:
+    machines:
+    - {id: reactor_1, type: reactor, capacity: 1}
+    - {id: reactor_2, type: reactor, capacity: 1}
+    - {id: reactor_3, type: reactor, capacity: 1}
+    - {id: reactor_4, type: reactor, capacity: 1}
+    processing_time: {base: 1.00, std: 0.015, distribution: normal}
+  S4_characterize:
+    machines:
+    - {id: photometer_1, type: photometer, capacity: 1}
+    processing_time: {base: 1.00, std: 0.015, distribution: normal}
+job_types:
+  SDL_experiment:
+    sequence: [S1, S2, S3, S2, S4]
+    material: sample
+    priority: normal
+    weight: 1.0
+generation_config:
+  parameter_space:
+    temperature: [400, 600]
+    pressure: [1, 10]
+    flow_rate: [10, 100]
+    time: [5, 20]
+  exploration_schedule:
+    phase_1: {jobs_range: [0, 10], param_variation: 0.25}
+    phase_2: {jobs_range: [10, 50], param_variation: 0.1}
+    phase_3: {jobs_range: [50, 200], param_variation: 0.05}
+  learning_model: gaussian_process
+  seed: 42
+
+unavailability_windows:
+  - {resource: reactor_1, a: 4.0, b: 7.0}

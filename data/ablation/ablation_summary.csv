@@ -1,0 +1,21 @@
+SDL,Configuration,n_trials,Makespan_mean_min,Makespan_sd_min,Total_evaluations_mean,Total_evaluations_sd,Tmax_violations_total_5_trials,Valid_experiments_mean_of_30
+Thin-film deposition,CASA (full),5,173.53,3.70,180.0,50.0,0,30.0
+Thin-film deposition,- tau normalization,5,169.85,1.19,79.0,28.6,0,30.0
+Thin-film deposition,- constraint conditioning,5,316.27,5.07,19.0,0.0,0,30.0
+Thin-film deposition,- feasibility layer,5,170.70,5.15,19.0,0.0,63,17.4
+Phase-transfer benzylation,CASA (full),5,205.00,6.69,58.4,22.0,0,30.0
+Phase-transfer benzylation,- tau normalization,5,291.65,21.01,19.0,0.0,0,30.0
+Phase-transfer benzylation,- constraint conditioning,5,359.32,16.32,21.0,2.3,0,30.0
+Phase-transfer benzylation,- feasibility layer,5,201.06,1.97,19.0,0.0,40,22.0
+Buchwald-Hartwig amination,CASA (full),5,218.29,3.36,54.4,32.7,0,30.0
+Buchwald-Hartwig amination,- tau normalization,5,218.44,2.63,73.6,13.6,0,30.0
+Buchwald-Hartwig amination,- constraint conditioning,5,218.28,3.14,46.6,13.8,0,30.0
+Buchwald-Hartwig amination,- feasibility layer,5,216.58,3.47,19.0,0.0,70,16.0
+Suzuki-Miyaura coupling,CASA (full),5,196.79,4.82,71.2,24.2,0,30.0
+Suzuki-Miyaura coupling,- tau normalization,5,196.29,4.32,83.4,32.8,0,30.0
+Suzuki-Miyaura coupling,- constraint conditioning,5,203.26,6.69,22.2,1.5,0,30.0
+Suzuki-Miyaura coupling,- feasibility layer,5,198.43,4.69,19.0,0.0,110,8.0
+Perovskite thin film,CASA (full),5,644.03,3.91,267.2,71.1,0,30.0
+Perovskite thin film,- tau normalization,5,650.00,22.76,269.4,190.9,0,30.0
+Perovskite thin film,- constraint conditioning,5,647.37,11.26,114.4,88.8,0,30.0
+Perovskite thin film,- feasibility layer,5,643.42,5.45,19.0,0.0,82,13.6

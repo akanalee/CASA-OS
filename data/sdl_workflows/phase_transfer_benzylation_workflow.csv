@@ -1,0 +1,9 @@
+Operation,Description_(instrument),Instrument_capacity,Expected_duration_min
+Op 1,Phase-transfer base preparation (liquid handler),8,3.0
+Op 2,Robotic transfer (robot arm),2,1.0
+Op 3,Substrate and BnBr dosing (doser),8,2.0
+Op 4,Biphasic alkylation (alkylation reactor),16,20.0
+Op 5,Robotic transfer (robot arm),2,1.0
+Op 6,Separation and quench (separator),8,2.0
+Op 7,Robotic transfer (robot arm),2,1.0
+Op 8,LC-MS analysis (LC-MS),2,12.0

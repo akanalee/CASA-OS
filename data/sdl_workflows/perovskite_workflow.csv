@@ -1,0 +1,9 @@
+Operation,Description_(instrument),Instrument_capacity,Expected_duration_min
+Op 1,Precursor mixing (liquid handler),3,5.0
+Op 2,Robotic transfer (robot arm),2,1.0
+Op 3,Spin coating (spin coater),3,5.0
+Op 4,Robotic transfer (robot arm),2,1.0
+Op 5,Annealing (annealing chamber),3,40.0
+Op 6,Robotic transfer (robot arm),2,1.0
+Op 7,Stage load (load lock),2,2.0
+Op 8,XRD characterization (XRD),2,40.0

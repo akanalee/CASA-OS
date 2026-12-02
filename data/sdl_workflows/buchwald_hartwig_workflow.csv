@@ -1,0 +1,8 @@
+Operation,Description_(instrument),Instrument_capacity,Expected_duration_min
+Op 1,Reagent dispense (liquid handler),4,0.5
+Op 2,Catalyst activation (activation station),8,1.0
+Op 3,Robotic transfer (robot arm),2,1.0
+Op 4,Amination reaction (flow reactor),6,10.0
+Op 5,Quench (quench module),2,0.3
+Op 6,Robotic transfer (robot arm),2,1.0
+Op 7,HPLC-UV-MS analysis (HPLC),2,14.0

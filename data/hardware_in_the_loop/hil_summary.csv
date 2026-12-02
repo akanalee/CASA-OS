@@ -1,0 +1,4 @@
+Method,n_campaigns,Makespan_mean_min,Makespan_sd_min,Tmax_violations_mean,Tmax_violations_sd,Valid_experiments_mean,Valid_experiments_sd,Mean_waiting_time_mean_min,Mean_waiting_time_sd_min,Worst_waiting_time_mean_min,Worst_waiting_time_sd_min,Best_objective_mean,Best_objective_sd
+CASA-OS (this work),10,16.36,0.42,0.0,0.0,12.0,0.0,0.506,0.004,0.536,0.011,0.409,0.168
+ChemOS,10,15.57,0.58,10.5,1.0,1.5,1.0,3.600,0.289,9.576,1.338,0.304,0.130
+GEMS,10,19.50,0.11,8.6,2.8,3.4,2.8,0.927,0.098,1.092,0.135,0.377,0.150

@@ -1,0 +1,180 @@
+env_config:
+  n_jobs: 30
+  buffer_size: 100
+  tmax_constraints: &id001
+  - from_step: S2
+    to_step: S4
+    max_waiting_time: 3.0
+  setup_times: {}
+  mask_config:
+    tmax_lookahead_depth: 2
+    tmax_time_budget_ms: 10
+    cache_enabled: true
+  min_processing_time: 0.0
+process_steps:
+  S1_catalyst_activation:
+    machines:
+    - id: glovebox_station_1
+      type: glovebox_station
+      capacity: 1
+    - id: glovebox_station_2
+      type: glovebox_station
+      capacity: 1
+    - id: glovebox_station_3
+      type: glovebox_station
+      capacity: 1
+    - id: glovebox_station_4
+      type: glovebox_station
+      capacity: 1
+    - id: glovebox_station_5
+      type: glovebox_station
+      capacity: 1
+    - id: glovebox_station_6
+      type: glovebox_station
+      capacity: 1
+    processing_time:
+      base: 4.0
+      std: 0.4
+      distribution: normal
+  S2_substrate_base_mix:
+    machines:
+    - id: mixer_1
+      type: mixer
+      capacity: 1
+    - id: mixer_2
+      type: mixer
+      capacity: 1
+    - id: mixer_3
+      type: mixer
+      capacity: 1
+    - id: mixer_4
+      type: mixer
+      capacity: 1
+    - id: mixer_5
+      type: mixer
+      capacity: 1
+    - id: mixer_6
+      type: mixer
+      capacity: 1
+    processing_time:
+      base: 2.0
+      std: 0.2
+      distribution: normal
+  S3_robotic_transfer:
+    machines:
+    - id: robot_arm_1
+      type: robot_arm
+      capacity: 1
+    - id: robot_arm_2
+      type: robot_arm
+      capacity: 1
+    processing_time:
+      base: 1.0
+      std: 0.1
+      distribution: normal
+  S4_coupling_reaction:
+    machines:
+    - id: flow_reactor_1
+      type: flow_reactor
+      capacity: 1
+    - id: flow_reactor_2
+      type: flow_reactor
+      capacity: 1
+    - id: flow_reactor_3
+      type: flow_reactor
+      capacity: 1
+    - id: flow_reactor_4
+      type: flow_reactor
+      capacity: 1
+    processing_time:
+      base: 10.0
+      std: 1.0
+      distribution: normal
+  S5_quench:
+    machines:
+    - id: quench_module_1
+      type: quench_module
+      capacity: 1
+    - id: quench_module_2
+      type: quench_module
+      capacity: 1
+    processing_time:
+      base: 1.0
+      std: 0.1
+      distribution: normal
+  S6_dilute_prep:
+    machines:
+    - id: liquid_handler_1
+      type: liquid_handler
+      capacity: 1
+    - id: liquid_handler_2
+      type: liquid_handler
+      capacity: 1
+    - id: liquid_handler_3
+      type: liquid_handler
+      capacity: 1
+    - id: liquid_handler_4
+      type: liquid_handler
+      capacity: 1
+    processing_time:
+      base: 3.0
+      std: 0.3
+      distribution: normal
+  S7_lcms_analysis:
+    machines:
+    - id: lcms_1
+      type: lcms
+      capacity: 1
+    - id: lcms_2
+      type: lcms
+      capacity: 1
+    processing_time:
+      base: 12.0
+      std: 1.2
+      distribution: normal
+job_types:
+  SDL_experiment:
+    sequence:
+    - S1
+    - S2
+    - S3
+    - S4
+    - S5
+    - S6
+    - S3
+    - S7
+    material: sample
+    priority: normal
+    weight: 1.0
+generation_config:
+  parameter_space:
+    temperature:
+    - 400
+    - 600
+    pressure:
+    - 1
+    - 10
+    flow_rate:
+    - 10
+    - 100
+    time:
+    - 5
+    - 20
+  exploration_schedule:
+    phase_1:
+      jobs_range:
+      - 0
+      - 10
+      param_variation: 0.25
+    phase_2:
+      jobs_range:
+      - 10
+      - 50
+      param_variation: 0.1
+    phase_3:
+      jobs_range:
+      - 50
+      - 200
+      param_variation: 0.05
+  learning_model: gaussian_process
+  seed: 42

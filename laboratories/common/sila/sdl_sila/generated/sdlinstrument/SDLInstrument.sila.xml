@@ -1,0 +1,261 @@
+<Feature xmlns="http://www.sila-standard.org" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Category="instruments" FeatureVersion="1.0" MaturityLevel="Draft" Originator="io.casaos" SiLA2Version="1.0" xsi:schemaLocation="http://www.sila-standard.org https://gitlab.com/SiLA2/sila_base/raw/master/schema/FeatureDefinition.xsd">
+  <Identifier>SDLInstrument</Identifier>
+  <DisplayName>SDL Instrument</DisplayName>
+  <Description>One physical instrument of a self-driving laboratory.</Description>
+  <Command>
+    <Identifier>RunOperation</Identifier>
+    <DisplayName>Run Operation</DisplayName>
+    <Description>Execute one scheduled operation.</Description>
+    <Observable>Yes</Observable>
+    <Parameter>
+      <Identifier>OperationId</Identifier>
+      <DisplayName>Operation Id</DisplayName>
+      <Description>Unique identifier of the operation to run.</Description>
+      <DataType>
+        <Basic>String</Basic>
+      </DataType>
+    </Parameter>
+    <Parameter>
+      <Identifier>OperationType</Identifier>
+      <DisplayName>Operation Type</DisplayName>
+      <Description>Process-stage label of the operation, for example S4.</Description>
+      <DataType>
+        <Basic>String</Basic>
+      </DataType>
+    </Parameter>
+    <Parameter>
+      <Identifier>ExperimentId</Identifier>
+      <DisplayName>Experiment Id</DisplayName>
+      <Description>Identifier of the experiment this operation belongs to.</Description>
+      <DataType>
+        <Basic>String</Basic>
+      </DataType>
+    </Parameter>
+    <Parameter>
+      <Identifier>Parameters</Identifier>
+      <DisplayName>Parameters</DisplayName>
+      <Description>JSON object of experiment parameters for this operation.</Description>
+      <DataType>
+        <Basic>String</Basic>
+      </DataType>
+    </Parameter>
+    <Response>
+      <Identifier>ActualStartMinute</Identifier>
+      <DisplayName>Actual Start Minute</DisplayName>
+      <Description>Instrument-clock minute at which it began the operation.</Description>
+      <DataType>
+        <Basic>Real</Basic>
+      </DataType>
+    </Response>
+    <Response>
+      <Identifier>ActualEndMinute</Identifier>
+      <DisplayName>Actual End Minute</DisplayName>
+      <Description>Instrument-clock minute at which it stopped working on it.</Description>
+      <DataType>
+        <Basic>Real</Basic>
+      </DataType>
+    </Response>
+    <Response>
+      <Identifier>Succeeded</Identifier>
+      <DisplayName>Succeeded</DisplayName>
+      <Description>True if the operation ran to completion.</Description>
+      <DataType>
+        <Basic>Boolean</Basic>
+      </DataType>
+    </Response>
+    <Response>
+      <Identifier>SampleConsumed</Identifier>
+      <DisplayName>Sample Consumed</DisplayName>
+      <Description>True if the material this operation was given can no longer be used.</Description>
+      <DataType>
+        <Basic>Boolean</Basic>
+      </DataType>
+    </Response>
+    <Response>
+      <Identifier>InstrumentFit</Identifier>
+      <DisplayName>Instrument Fit</DisplayName>
+      <Description>True if the instrument remains fit to accept further operations.</Description>
+      <DataType>
+        <Basic>Boolean</Basic>
+      </DataType>
+    </Response>
+    <Response>
+      <Identifier>ResultPayload</Identifier>
+      <DisplayName>Result Payload</DisplayName>
+      <Description>JSON object of whatever this instrument measured or produced.</Description>
+      <DataType>
+        <Basic>String</Basic>
+      </DataType>
+    </Response>
+    <DefinedExecutionErrors>
+      <Identifier>InstrumentBusy</Identifier>
+      <Identifier>OperationTypeNotSupported</Identifier>
+      <Identifier>DuplicateOperation</Identifier>
+      <Identifier>ParameterOutOfRange</Identifier>
+      <Identifier>InstrumentUnfit</Identifier>
+      <Identifier>InstrumentInMaintenance</Identifier>
+    </DefinedExecutionErrors>
+  </Command>
+  <Command>
+    <Identifier>QueryOperation</Identifier>
+    <DisplayName>Query Operation</DisplayName>
+    <Description>Ask what became of an operation whose reply was never received.</Description>
+    <Observable>No</Observable>
+    <Parameter>
+      <Identifier>OperationId</Identifier>
+      <DisplayName>Operation Id</DisplayName>
+      <Description>The operation to ask about.</Description>
+      <DataType>
+        <Basic>String</Basic>
+      </DataType>
+    </Parameter>
+    <Response>
+      <Identifier>Known</Identifier>
+      <DisplayName>Known</DisplayName>
+      <Description>True if this instrument has a record of that operation.</Description>
+      <DataType>
+        <Basic>Boolean</Basic>
+      </DataType>
+    </Response>
+    <Response>
+      <Identifier>Finished</Identifier>
+      <DisplayName>Finished</DisplayName>
+      <Description>True if it is no longer in progress.</Description>
+      <DataType>
+        <Basic>Boolean</Basic>
+      </DataType>
+    </Response>
+    <Response>
+      <Identifier>Succeeded</Identifier>
+      <DisplayName>Succeeded</DisplayName>
+      <Description>True if it ran to completion.</Description>
+      <DataType>
+        <Basic>Boolean</Basic>
+      </DataType>
+    </Response>
+    <Response>
+      <Identifier>SampleConsumed</Identifier>
+      <DisplayName>Sample Consumed</DisplayName>
+      <Description>True if the material can no longer be used.</Description>
+      <DataType>
+        <Basic>Boolean</Basic>
+      </DataType>
+    </Response>
+    <Response>
+      <Identifier>InstrumentFit</Identifier>
+      <DisplayName>Instrument Fit</DisplayName>
+      <Description>True if the instrument remains fit to accept further work.</Description>
+      <DataType>
+        <Basic>Boolean</Basic>
+      </DataType>
+    </Response>
+    <Response>
+      <Identifier>ActualStartMinute</Identifier>
+      <DisplayName>Actual Start Minute</DisplayName>
+      <Description>When it began, or zero if it never did.</Description>
+      <DataType>
+        <Basic>Real</Basic>
+      </DataType>
+    </Response>
+    <Response>
+      <Identifier>ActualEndMinute</Identifier>
+      <DisplayName>Actual End Minute</DisplayName>
+      <Description>When it stopped, or zero if it has not.</Description>
+      <DataType>
+        <Basic>Real</Basic>
+      </DataType>
+    </Response>
+    <Response>
+      <Identifier>ResultPayload</Identifier>
+      <DisplayName>Result Payload</DisplayName>
+      <Description>What it produced, if anything.</Description>
+      <DataType>
+        <Basic>String</Basic>
+      </DataType>
+    </Response>
+  </Command>
+  <Property>
+    <Identifier>InstrumentName</Identifier>
+    <DisplayName>Instrument Name</DisplayName>
+    <Description>Identifier of this instrument on the platform.</Description>
+    <Observable>No</Observable>
+    <DataType>
+      <Basic>String</Basic>
+    </DataType>
+  </Property>
+  <Property>
+    <Identifier>InstrumentClass</Identifier>
+    <DisplayName>Instrument Class</DisplayName>
+    <Description>The instrument group this unit belongs to.</Description>
+    <Observable>No</Observable>
+    <DataType>
+      <Basic>String</Basic>
+    </DataType>
+  </Property>
+  <Property>
+    <Identifier>SupportedOperationTypes</Identifier>
+    <DisplayName>Supported Operation Types</DisplayName>
+    <Description>JSON array of the process stages this instrument can perform.</Description>
+    <Observable>No</Observable>
+    <DataType>
+      <Basic>String</Basic>
+    </DataType>
+  </Property>
+  <Property>
+    <Identifier>SupportedParameters</Identifier>
+    <DisplayName>Supported Parameters</DisplayName>
+    <Description>JSON object of the parameters this instrument accepts, each with its type and permitted range.</Description>
+    <Observable>No</Observable>
+    <DataType>
+      <Basic>String</Basic>
+    </DataType>
+  </Property>
+  <Property>
+    <Identifier>State</Identifier>
+    <DisplayName>State</DisplayName>
+    <Description>Idle, Busy, Maintenance or Unfit.</Description>
+    <Observable>Yes</Observable>
+    <DataType>
+      <Basic>String</Basic>
+    </DataType>
+  </Property>
+  <Property>
+    <Identifier>CurrentOperationId</Identifier>
+    <DisplayName>Current Operation Id</DisplayName>
+    <Description>Identifier of the operation in progress, empty when idle.</Description>
+    <Observable>Yes</Observable>
+    <DataType>
+      <Basic>String</Basic>
+    </DataType>
+  </Property>
+  <DefinedExecutionError>
+    <Identifier>InstrumentBusy</Identifier>
+    <DisplayName>Instrument Busy</DisplayName>
+    <Description>The instrument is already executing an operation and did not take this one.</Description>
+  </DefinedExecutionError>
+  <DefinedExecutionError>
+    <Identifier>OperationTypeNotSupported</Identifier>
+    <DisplayName>Operation Type Not Supported</DisplayName>
+    <Description>The requested operation type is not one this instrument performs.</Description>
+  </DefinedExecutionError>
+  <DefinedExecutionError>
+    <Identifier>DuplicateOperation</Identifier>
+    <DisplayName>Duplicate Operation</DisplayName>
+    <Description>This operation identifier has already been accepted by this instrument.</Description>
+  </DefinedExecutionError>
+  <DefinedExecutionError>
+    <Identifier>ParameterOutOfRange</Identifier>
+    <DisplayName>Parameter Out Of Range</DisplayName>
+    <Description>A parameter was missing, of the wrong type, or outside the range this instrument accepts.</Description>
+  </DefinedExecutionError>
+  <DefinedExecutionError>
+    <Identifier>InstrumentInMaintenance</Identifier>
+    <DisplayName>Instrument In Maintenance</DisplayName>
+    <Description>The instrument is stopped for scheduled servicing and is not accepting work until the window closes.</Description>
+  </DefinedExecutionError>
+  <DefinedExecutionError>
+    <Identifier>InstrumentUnfit</Identifier>
+    <DisplayName>Instrument Unfit</DisplayName>
+    <Description>The instrument has suffered a disabling fault and is not accepting work until it is serviced.</Description>
+  </DefinedExecutionError>
+</Feature>

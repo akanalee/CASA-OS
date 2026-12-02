@@ -1,0 +1,6 @@
+Operation,Description_(instrument),Instrument_capacity,Expected_duration_min
+Op 1,Precursor mixing (liquid handler),2,1.0
+Op 2,Transfer (robot arm),2,0.5
+Op 3,Main reaction (reactor),4,1.0
+Op 4,Transfer (robot arm),2,0.5
+Op 5,Characterization (remote photometer),1,1.0
