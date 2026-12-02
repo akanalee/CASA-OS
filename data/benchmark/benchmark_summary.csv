@@ -19,8 +19,8 @@ Suzuki-Miyaura coupling,Source-specific DRL scheduler,5,199.93,6.80,15.7,5.4,65.
 Suzuki-Miyaura coupling,CASA (this work),5,196.79,4.82,8.4,3.3,71.2,24.2,0,30.0
 Suzuki-Miyaura coupling,ChemOS built-in dispatch,5,202.38,4.16,0.0,0.0,,,40,22.0
 Suzuki-Miyaura coupling,GEMS penalty-aware scheduler,5,203.73,2.38,1310.9,27.7,,,0,30.0
-Perovskite thin film,MILP (Gurobi),5,619.98,9.58,3695.2,447.7,19.0,0.0,0,30.0
-Perovskite thin film,Source-specific DRL scheduler,5,706.30,28.25,10.2,5.6,51.8,37.3,0,30.0
-Perovskite thin film,CASA (this work),5,644.03,3.91,20.3,5.2,267.2,71.1,0,30.0
-Perovskite thin film,ChemOS built-in dispatch,5,656.86,7.77,0.1,0.1,,,110,8.0
-Perovskite thin film,GEMS penalty-aware scheduler,5,723.17,31.79,1510.2,114.0,,,48,20.4
+Perovskite thin-film synthesis,MILP (Gurobi),5,619.98,9.58,3695.2,447.7,19.0,0.0,0,30.0
+Perovskite thin-film synthesis,Source-specific DRL scheduler,5,706.30,28.25,10.2,5.6,51.8,37.3,0,30.0
+Perovskite thin-film synthesis,CASA (this work),5,644.03,3.91,20.3,5.2,267.2,71.1,0,30.0
+Perovskite thin-film synthesis,ChemOS built-in dispatch,5,656.86,7.77,0.1,0.1,,,110,8.0
+Perovskite thin-film synthesis,GEMS penalty-aware scheduler,5,723.17,31.79,1510.2,114.0,,,48,20.4

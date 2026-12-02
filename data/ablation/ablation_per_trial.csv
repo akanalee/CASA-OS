@@ -19,11 +19,11 @@ Suzuki-Miyaura coupling,CASA (full),2,22222,202.0161,79,0,30
 Suzuki-Miyaura coupling,CASA (full),3,33333,196.9814,94,0,30
 Suzuki-Miyaura coupling,CASA (full),4,44444,194.1125,88,0,30
 Suzuki-Miyaura coupling,CASA (full),5,55555,190.1812,34,0,30
-Perovskite thin film,CASA (full),1,11111,638.6573,229,0,30
-Perovskite thin film,CASA (full),2,22222,644.6888,170,0,30
-Perovskite thin film,CASA (full),3,33333,647.4500,267,0,30
-Perovskite thin film,CASA (full),4,44444,647.7837,342,0,30
-Perovskite thin film,CASA (full),5,55555,641.5713,328,0,30
+Perovskite thin-film synthesis,CASA (full),1,11111,638.6573,229,0,30
+Perovskite thin-film synthesis,CASA (full),2,22222,644.6888,170,0,30
+Perovskite thin-film synthesis,CASA (full),3,33333,647.4500,267,0,30
+Perovskite thin-film synthesis,CASA (full),4,44444,647.7837,342,0,30
+Perovskite thin-film synthesis,CASA (full),5,55555,641.5713,328,0,30
 Thin-film deposition,- tau normalization,1,11111,169.02,53,0,30
 Thin-film deposition,- tau normalization,2,22222,170.66,59,0,30
 Thin-film deposition,- tau normalization,3,33333,168.18,65,0,30
@@ -44,11 +44,11 @@ Suzuki-Miyaura coupling,- tau normalization,2,22222,202.55,90,0,30
 Suzuki-Miyaura coupling,- tau normalization,3,33333,196.55,96,0,30
 Suzuki-Miyaura coupling,- tau normalization,4,44444,192.68,28,0,30
 Suzuki-Miyaura coupling,- tau normalization,5,55555,191.83,88,0,30
-Perovskite thin film,- tau normalization,1,11111,635.90,274,0,30
-Perovskite thin film,- tau normalization,2,22222,654.96,101,0,30
-Perovskite thin film,- tau normalization,3,33333,687.50,56,0,30
-Perovskite thin film,- tau normalization,4,44444,640.36,476,0,30
-Perovskite thin film,- tau normalization,5,55555,631.29,440,0,30
+Perovskite thin-film synthesis,- tau normalization,1,11111,635.90,274,0,30
+Perovskite thin-film synthesis,- tau normalization,2,22222,654.96,101,0,30
+Perovskite thin-film synthesis,- tau normalization,3,33333,687.50,56,0,30
+Perovskite thin-film synthesis,- tau normalization,4,44444,640.36,476,0,30
+Perovskite thin-film synthesis,- tau normalization,5,55555,631.29,440,0,30
 Thin-film deposition,- constraint conditioning,1,11111,310.04,19,0,30
 Thin-film deposition,- constraint conditioning,2,22222,320.08,19,0,30
 Thin-film deposition,- constraint conditioning,3,33333,317.99,19,0,30
@@ -69,11 +69,11 @@ Suzuki-Miyaura coupling,- constraint conditioning,2,22222,206.65,22,0,30
 Suzuki-Miyaura coupling,- constraint conditioning,3,33333,206.90,23,0,30
 Suzuki-Miyaura coupling,- constraint conditioning,4,44444,205.21,20,0,30
 Suzuki-Miyaura coupling,- constraint conditioning,5,55555,191.34,24,0,30
-Perovskite thin film,- constraint conditioning,1,11111,659.61,169,0,30
-Perovskite thin film,- constraint conditioning,2,22222,639.80,71,0,30
-Perovskite thin film,- constraint conditioning,3,33333,638.49,43,0,30
-Perovskite thin film,- constraint conditioning,4,44444,659.78,244,0,30
-Perovskite thin film,- constraint conditioning,5,55555,639.18,45,0,30
+Perovskite thin-film synthesis,- constraint conditioning,1,11111,659.61,169,0,30
+Perovskite thin-film synthesis,- constraint conditioning,2,22222,639.80,71,0,30
+Perovskite thin-film synthesis,- constraint conditioning,3,33333,638.49,43,0,30
+Perovskite thin-film synthesis,- constraint conditioning,4,44444,659.78,244,0,30
+Perovskite thin-film synthesis,- constraint conditioning,5,55555,639.18,45,0,30
 Thin-film deposition,- feasibility layer,1,11111,166.62,19,11,19
 Thin-film deposition,- feasibility layer,2,22222,178.02,19,14,16
 Thin-film deposition,- feasibility layer,3,33333,166.79,19,11,19
@@ -94,8 +94,8 @@ Suzuki-Miyaura coupling,- feasibility layer,2,22222,200.29,19,19,11
 Suzuki-Miyaura coupling,- feasibility layer,3,33333,195.64,19,24,6
 Suzuki-Miyaura coupling,- feasibility layer,4,44444,196.74,19,24,6
 Suzuki-Miyaura coupling,- feasibility layer,5,55555,193.79,19,21,9
-Perovskite thin film,- feasibility layer,1,11111,646.08,19,15,15
-Perovskite thin film,- feasibility layer,2,22222,637.52,19,14,16
-Perovskite thin film,- feasibility layer,3,33333,637.59,19,18,12
-Perovskite thin film,- feasibility layer,4,44444,647.06,19,20,10
-Perovskite thin film,- feasibility layer,5,55555,648.86,19,15,15
+Perovskite thin-film synthesis,- feasibility layer,1,11111,646.08,19,15,15
+Perovskite thin-film synthesis,- feasibility layer,2,22222,637.52,19,14,16
+Perovskite thin-film synthesis,- feasibility layer,3,33333,637.59,19,18,12
+Perovskite thin-film synthesis,- feasibility layer,4,44444,647.06,19,20,10
+Perovskite thin-film synthesis,- feasibility layer,5,55555,648.86,19,15,15

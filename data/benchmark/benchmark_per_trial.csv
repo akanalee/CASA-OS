@@ -99,28 +99,28 @@ Suzuki-Miyaura coupling,GEMS penalty-aware scheduler,2,22222,204.3847,1329.175,,
 Suzuki-Miyaura coupling,GEMS penalty-aware scheduler,3,33333,203.0942,1309.921,,0,30
 Suzuki-Miyaura coupling,GEMS penalty-aware scheduler,4,44444,204.5412,1263.265,,0,30
 Suzuki-Miyaura coupling,GEMS penalty-aware scheduler,5,55555,200.0958,1324.821,,0,30
-Perovskite thin film,MILP (Gurobi),1,11111,630.6294,3328.924,19,0,30
-Perovskite thin film,MILP (Gurobi),2,22222,606.1011,4073.512,19,0,30
-Perovskite thin film,MILP (Gurobi),3,33333,618.0322,3238.728,19,0,30
-Perovskite thin film,MILP (Gurobi),4,44444,627.2340,3587.483,19,0,30
-Perovskite thin film,MILP (Gurobi),5,55555,617.9028,4247.118,19,0,30
-Perovskite thin film,Source-specific DRL scheduler,1,11111,734.9699,18.920,118,0,30
-Perovskite thin film,Source-specific DRL scheduler,2,22222,684.5149,6.108,35,0,30
-Perovskite thin film,Source-specific DRL scheduler,3,33333,694.2890,9.035,42,0,30
-Perovskite thin film,Source-specific DRL scheduler,4,44444,738.3581,11.996,35,0,30
-Perovskite thin film,Source-specific DRL scheduler,5,55555,679.3885,5.020,29,0,30
-Perovskite thin film,CASA (this work),1,11111,638.6573,22.672,229,0,30
-Perovskite thin film,CASA (this work),2,22222,644.6888,13.415,170,0,30
-Perovskite thin film,CASA (this work),3,33333,647.4500,18.030,267,0,30
-Perovskite thin film,CASA (this work),4,44444,647.7837,27.255,342,0,30
-Perovskite thin film,CASA (this work),5,55555,641.5713,19.924,328,0,30
-Perovskite thin film,ChemOS built-in dispatch,1,11111,650.7562,0.048,,21,9
-Perovskite thin film,ChemOS built-in dispatch,2,22222,646.4589,0.251,,23,7
-Perovskite thin film,ChemOS built-in dispatch,3,33333,661.6811,0.081,,21,9
-Perovskite thin film,ChemOS built-in dispatch,4,44444,664.2577,0.048,,24,6
-Perovskite thin film,ChemOS built-in dispatch,5,55555,661.1308,0.037,,21,9
-Perovskite thin film,GEMS penalty-aware scheduler,1,11111,767.8172,1481.214,,7,23
-Perovskite thin film,GEMS penalty-aware scheduler,2,22222,703.3638,1711.820,,9,21
-Perovskite thin film,GEMS penalty-aware scheduler,3,33333,733.9907,1434.465,,10,20
-Perovskite thin film,GEMS penalty-aware scheduler,4,44444,726.5869,1456.242,,10,20
-Perovskite thin film,GEMS penalty-aware scheduler,5,55555,684.0942,1467.300,,12,18
+Perovskite thin-film synthesis,MILP (Gurobi),1,11111,630.6294,3328.924,19,0,30
+Perovskite thin-film synthesis,MILP (Gurobi),2,22222,606.1011,4073.512,19,0,30
+Perovskite thin-film synthesis,MILP (Gurobi),3,33333,618.0322,3238.728,19,0,30
+Perovskite thin-film synthesis,MILP (Gurobi),4,44444,627.2340,3587.483,19,0,30
+Perovskite thin-film synthesis,MILP (Gurobi),5,55555,617.9028,4247.118,19,0,30
+Perovskite thin-film synthesis,Source-specific DRL scheduler,1,11111,734.9699,18.920,118,0,30
+Perovskite thin-film synthesis,Source-specific DRL scheduler,2,22222,684.5149,6.108,35,0,30
+Perovskite thin-film synthesis,Source-specific DRL scheduler,3,33333,694.2890,9.035,42,0,30
+Perovskite thin-film synthesis,Source-specific DRL scheduler,4,44444,738.3581,11.996,35,0,30
+Perovskite thin-film synthesis,Source-specific DRL scheduler,5,55555,679.3885,5.020,29,0,30
+Perovskite thin-film synthesis,CASA (this work),1,11111,638.6573,22.672,229,0,30
+Perovskite thin-film synthesis,CASA (this work),2,22222,644.6888,13.415,170,0,30
+Perovskite thin-film synthesis,CASA (this work),3,33333,647.4500,18.030,267,0,30
+Perovskite thin-film synthesis,CASA (this work),4,44444,647.7837,27.255,342,0,30
+Perovskite thin-film synthesis,CASA (this work),5,55555,641.5713,19.924,328,0,30
+Perovskite thin-film synthesis,ChemOS built-in dispatch,1,11111,650.7562,0.048,,21,9
+Perovskite thin-film synthesis,ChemOS built-in dispatch,2,22222,646.4589,0.251,,23,7
+Perovskite thin-film synthesis,ChemOS built-in dispatch,3,33333,661.6811,0.081,,21,9
+Perovskite thin-film synthesis,ChemOS built-in dispatch,4,44444,664.2577,0.048,,24,6
+Perovskite thin-film synthesis,ChemOS built-in dispatch,5,55555,661.1308,0.037,,21,9
+Perovskite thin-film synthesis,GEMS penalty-aware scheduler,1,11111,767.8172,1481.214,,7,23
+Perovskite thin-film synthesis,GEMS penalty-aware scheduler,2,22222,703.3638,1711.820,,9,21
+Perovskite thin-film synthesis,GEMS penalty-aware scheduler,3,33333,733.9907,1434.465,,10,20
+Perovskite thin-film synthesis,GEMS penalty-aware scheduler,4,44444,726.5869,1456.242,,10,20
+Perovskite thin-film synthesis,GEMS penalty-aware scheduler,5,55555,684.0942,1467.300,,12,18

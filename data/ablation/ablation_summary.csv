@@ -15,7 +15,7 @@ Suzuki-Miyaura coupling,CASA (full),5,196.79,4.82,71.2,24.2,0,30.0
 Suzuki-Miyaura coupling,- tau normalization,5,196.29,4.32,83.4,32.8,0,30.0
 Suzuki-Miyaura coupling,- constraint conditioning,5,203.26,6.69,22.2,1.5,0,30.0
 Suzuki-Miyaura coupling,- feasibility layer,5,198.43,4.69,19.0,0.0,110,8.0
-Perovskite thin film,CASA (full),5,644.03,3.91,267.2,71.1,0,30.0
-Perovskite thin film,- tau normalization,5,650.00,22.76,269.4,190.9,0,30.0
-Perovskite thin film,- constraint conditioning,5,647.37,11.26,114.4,88.8,0,30.0
-Perovskite thin film,- feasibility layer,5,643.42,5.45,19.0,0.0,82,13.6
+Perovskite thin-film synthesis,CASA (full),5,644.03,3.91,267.2,71.1,0,30.0
+Perovskite thin-film synthesis,- tau normalization,5,650.00,22.76,269.4,190.9,0,30.0
+Perovskite thin-film synthesis,- constraint conditioning,5,647.37,11.26,114.4,88.8,0,30.0
+Perovskite thin-film synthesis,- feasibility layer,5,643.42,5.45,19.0,0.0,82,13.6
