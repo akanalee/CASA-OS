@@ -14,4 +14,4 @@ Gradient-norm clip,1.0
 Experiments per training campaign,36
 "Maximum training iterations, I",1000
 "Penalty weight of maximum waiting-time constraint, w_T",1.0
-"Penalty floor, phi",0.1
+"Penalty floor, r_min",0.1
